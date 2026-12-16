@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citylight Sermon Uploader | Citylight Church</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #222; background: #faf9f6; line-height: 1.65; }
+  .topbar { background: #111; color: #fff; padding: 14px 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 3px solid #E0AC2B; }
+  .brand { font-family: Georgia, serif; font-size: 20px; font-weight: 700; letter-spacing: 0.4px; }
+  .brand span { color: #E0AC2B; }
+  nav a { color: #f1f1f1; text-decoration: none; margin-left: 22px; font-size: 14px; font-weight: 500; }
+  nav a:hover { color: #E0AC2B; }
+  .hero { max-width: 960px; margin: 40px auto 24px; background: #fff; border: 1px solid #e7e2d5; border-radius: 10px; padding: 38px 42px; box-shadow: 0 2px 10px rgba(0,0,0,0.03); }
+  .yt-badge { display: inline-flex; align-items: center; gap: 10px; background: #fff5f5; border: 1px solid #f5c2c2; border-radius: 999px; padding: 6px 16px; font-size: 13px; font-weight: 600; color: #b71c1c; margin-bottom: 18px; }
+  h1 { font-family: Georgia, serif; font-size: 34px; margin: 0 0 14px; color: #111; line-height: 1.2; }
+  .lead { font-size: 17px; color: #444; margin: 0 0 26px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 22px; }
+  .card { background: #fdfbf7; border: 1px solid #eadfc7; border-left: 4px solid #E0AC2B; border-radius: 6px; padding: 18px 20px; }
+  .card h3 { margin: 0 0 8px; font-size: 16px; color: #111; }
+  .card p { margin: 0; font-size: 14px; color: #444; }
+  .channels { margin-top: 26px; padding-top: 20px; border-top: 1px solid #eee; font-size: 14px; color: #333; }
+  .channels a { color: #0b57d0; text-decoration: none; font-weight: 600; }
+  footer { max-width: 960px; margin: 22px auto 40px; padding: 18px 24px; background: #fff; border: 1px solid #e7e2d5; border-radius: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: #555; }
+  footer a { color: #111; font-weight: 600; text-decoration: underline; margin-right: 16px; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Citylight <span>Church</span> &middot; Sermon Uploader</div>
+    <nav>
+      <a href="https://www.wearecitylight.org/sermon-archive">Sermon Archive</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="yt-badge">
+      <svg width="24" height="17" viewBox="0 0 24 17" aria-hidden="true">
+        <rect width="24" height="17" rx="4" fill="#FF0000"/>
+        <polygon points="10,4.5 16.5,8.5 10,12.5" fill="#FFFFFF"/>
+      </svg>
+      Developed with YouTube API Services
+    </div>
+
+    <h1>Citylight Sermon Uploader</h1>
+    <p class="lead">
+      <strong>Citylight Sermon Uploader</strong> is an internal desktop publishing utility operated exclusively by
+      Citylight Church pastoral staff in Northern Virginia. It uploads our church's own weekly Sunday sermon
+      recordings (exported from Resi Studio) directly to our official church YouTube channels and hosts public
+      sermon PDFs and discussion guides for <a href="https://www.wearecitylight.org/sermon-archive">wearecitylight.org/sermon-archive</a>.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Internal Staff Use Only</h3>
+        <p>Used solely by authorized Citylight Church staff on an office Mac. Never distributed publicly, never monetized, and contains no third-party user accounts.</p>
+      </div>
+      <div class="card">
+        <h3>Official YouTube Data API v3</h3>
+        <p>Uploads standalone sermon MP4s via <code>videos.insert</code>, attaches sermon graphics via <code>thumbnails.set</code>, and verifies channel ownership via <code>channels.list</code>.</p>
+      </div>
+    </div>
+
+    <div class="channels">
+      <strong>Official Citylight Church YouTube Channels Managed by This Tool:</strong><br>
+      &bull; Citylight Falls Church: <a href="https://www.youtube.com/@citylightchurch9394">Citylight Church (@citylightchurch9394)</a><br>
+      &bull; Citylight Reston: <a href="https://www.youtube.com/@wearecitylightreston">Citylight Church Reston (@wearecitylightreston)</a>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Legal &amp; Compliance:</strong>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+    </div>
+    <div>Contact: <a href="mailto:bruce@wearecitylight.org" style="margin-right:0;">bruce@wearecitylight.org</a></div>
+  </footer>
+</body>
+</html>

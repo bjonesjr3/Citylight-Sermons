@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Citylight Sermon Uploader</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #222; background: #faf9f6; line-height: 1.65; }
+  .topbar { background: #111; color: #fff; padding: 14px 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 3px solid #E0AC2B; }
+  .brand { font-family: Georgia, serif; font-size: 20px; font-weight: 700; }
+  .brand span { color: #E0AC2B; }
+  nav a { color: #f1f1f1; text-decoration: none; margin-left: 22px; font-size: 14px; font-weight: 500; }
+  .doc { max-width: 860px; margin: 32px auto 48px; background: #fff; border: 1px solid #e7e2d5; border-radius: 10px; padding: 36px 44px; }
+  h1 { font-family: Georgia, serif; font-size: 30px; margin: 0 0 6px; color: #111; }
+  .meta { font-size: 13px; color: #666; margin: 0 0 24px; }
+  h2 { font-family: Georgia, serif; font-size: 20px; color: #111; border-bottom: 2px solid #E0AC2B; display: inline-block; margin: 22px 0 10px; padding-bottom: 2px; }
+  p, li { font-size: 15px; color: #333; }
+  ul { padding-left: 22px; }
+  .callout { background: #fdfbf7; border: 1px solid #eadfc7; border-left: 4px solid #E0AC2B; padding: 14px 18px; border-radius: 6px; margin: 16px 0; }
+  a { color: #0b57d0; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Citylight <span>Church</span> &middot; Sermon Uploader</div>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 16, 2026 &middot; Organization: Citylight Church (<a href="https://www.wearecitylight.org">https://www.wearecitylight.org</a>)</p>
+
+    <div class="callout">
+      <strong>YouTube API Services Disclosure:</strong> Citylight Sermon Uploader uses <strong>YouTube API Services</strong>.
+      By using this internal tool, authorized staff acknowledge Google's Privacy Policy at
+      <a href="https://www.google.com/policies/privacy">https://www.google.com/policies/privacy</a>
+      and the YouTube Terms of Service at
+      <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>.
+    </div>
+
+    <h2>1. Scope and Purpose</h2>
+    <p>
+      <strong>Citylight Sermon Uploader</strong> (Google Cloud Project ID: <code>sage-ace-517904-b9</code>, Project Number: <code>314474078704</code>)
+      is a private, internal desktop utility operated exclusively by authorized Citylight Church staff. It is not distributed
+      to external users or the public. Its sole purpose is uploading Citylight Church's own weekly Sunday sermon videos
+      to our two official church YouTube channels (<code>@citylightchurch9394</code> and <code>@wearecitylightreston</code>).
+    </p>
+
+    <h2>2. Data Accessed via YouTube API Services</h2>
+    <ul>
+      <li><strong>Channel verification (<code>channels.list</code>):</strong> Reads only the authorized church channel's ID, title, and handle to ensure each sermon uploads to the correct Citylight location channel.</li>
+      <li><strong>Video and metadata publishing (<code>videos.insert</code>, <code>thumbnails.set</code>, <code>playlistItems.insert</code>, <code>videos.list</code>):</strong> Uploads our church's sermon MP4 file, title, description, thumbnail, and playlist placement, and reads back the resulting public YouTube video ID and status.</li>
+      <li><strong>No third-party data:</strong> The application never accesses, collects, stores, or processes data from external YouTube users, viewers, comments, subscriptions, or third-party channels.</li>
+    </ul>
+
+    <h2>3. Storage, Sharing, and Non-Commercial Use</h2>
+    <p>
+      OAuth 2.0 refresh tokens are stored locally with owner-only filesystem permissions (<code>chmod 600</code>) on an
+      authorized Citylight Church staff workstation and are never uploaded to public repositories or shared externally.
+      The only YouTube metadata retained after upload is the public video URL (<code>https://youtu.be/&lt;videoId&gt;</code>)
+      used to embed the official YouTube video player on <a href="https://www.wearecitylight.org/sermon-archive">wearecitylight.org/sermon-archive</a>.
+      Citylight Church does not sell, share, transfer, or use YouTube API data for advertising or AI model training.
+    </p>
+
+    <h2>4. Revoking Access and Data Deletion</h2>
+    <p>
+      Authorized channel owners can revoke Citylight Sermon Uploader's access to YouTube API Services at any time via
+      the Google Security Settings page:
+      <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+      Upon revocation or request to <a href="mailto:bruce@wearecitylight.org">bruce@wearecitylight.org</a>, all locally
+      stored OAuth tokens and temporary configuration files are permanently deleted immediately (within 24 hours).
+    </p>
+
+    <h2>5. Contact Information</h2>
+    <p>
+      For privacy questions, compliance notices, or deletion requests, contact:<br>
+      <strong>Bruce Jones Jr., Discipleship Pastor, Citylight Church</strong><br>
+      Email: <a href="mailto:bruce@wearecitylight.org">bruce@wearecitylight.org</a> &middot; Website: <a href="https://www.wearecitylight.org">https://www.wearecitylight.org</a>
+    </p>
+  </main>
+</body>
+</html>
